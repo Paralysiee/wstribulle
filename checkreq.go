@@ -124,7 +124,7 @@ func CheckReq() {
 	}
 
 	// Close the multipart writer
-	err = writer.Close()
+	err := writer.Close()
 	if err != nil {
 		return
 	}
